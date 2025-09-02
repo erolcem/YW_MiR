@@ -1,0 +1,14 @@
+# Simple MiR100 Control Requirements
+# Only need requests for API communication
+
+requests>=2.28.0
+
+# That's it! Keep it simple.
+
+## Installation:
+# pip install requests
+
+## Usage:
+# python test_mir_api.py          - Test connection and interactive control
+# python simple_mir_control.py    - Example collaborative workflow
+# python clean_integration.py     - Integration example
